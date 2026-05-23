@@ -1,0 +1,2 @@
+# nullptr.github.io
+NULL
